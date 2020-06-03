@@ -1,13 +1,3 @@
-ようこそ、zinbeijettのwikiへ!
+ようこそ、zinbeijettの[wiki](https://github.com/takkii/zinbeijett/wiki/%E4%BB%95%E6%A7%98)へ!
 
-[ 変更点 ]
-
-```markdown
-
-・ GitLabより移動しました。
-
-・ brachをわけて開発をすることにより直接masterにpushを避けました。
-
-・ Travis.ciを導入することでpush時にテストコードを走らせ、rspec/minitest/unit-testをチェックします。
-
-```
+※ wikiには仕様ページへ移動するリンクが貼ってあります。
