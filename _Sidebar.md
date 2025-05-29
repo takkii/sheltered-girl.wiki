@@ -1,1 +1,1 @@
-_zinbeijett_
+_MITライセンス_
