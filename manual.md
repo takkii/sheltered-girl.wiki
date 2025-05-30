@@ -432,10 +432,6 @@ O
 
 ※ 50音で引数は最大10まで、逆変換はローマ字とカタカナに対応しました。あと、ランナーを追加しました。
 
-![百人一首](https://github.com/takkii/zinbeijett/blob/main/img/hyaku.png)
-
-![百人一首](https://github.com/takkii/zinbeijett/blob/main/img/hyaku2.png)
-
 _UML図 (zinbeijett)_
 
 ![zinbeijett_uml](https://github.com/takkii/zinbeijett/blob/main/out/zinbeijett/zinbeijett.png)
