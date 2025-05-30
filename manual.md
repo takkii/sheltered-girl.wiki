@@ -432,8 +432,6 @@ O
 
 ※ 50音で引数は最大10まで、逆変換はローマ字とカタカナに対応しました。あと、ランナーを追加しました。
 
-_※ WSL2、Linuxカーネル、MacOSなどUNIX環境を想定しています。Windows環境MSYS2などは空白が返ります。_
-
 ![百人一首](https://github.com/takkii/zinbeijett/blob/main/img/hyaku.png)
 
 ![百人一首](https://github.com/takkii/zinbeijett/blob/main/img/hyaku2.png)
