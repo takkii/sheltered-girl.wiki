@@ -1,24 +1,27 @@
 ### 仕様
 
+#### 実装完了項目
 
 - [x] アルファベット27文字すべてオプションで作る。
-
-※（全27種類） → 現在(2020/6/3)、残り9種類 → 全27種類オプション完成。
-
-- [x] オプションがないときに違うオプションを選択してください → 表示しない
-- [x] テスト項目をもう少し詳細にしていく → ファイルごとにセットする
-- [x] RubyGemsにMITライセンスでOSS活動の集大成、GitHubにsponsorから寄付ができるように設置。
+- [x] 全27種類 → 現在(2020/6/3)、残り9種類 → 全27種類オプション完成。
+- [x] オプションがないときに違うオプションを選択してください → 表示しないに変更。
+- [x] テスト項目をもう少し詳細にしていく → ファイルごとに設定した。
 - [x] benchmark.rbを削除。minitest/benchmarkで計測。ミニテストランナーで確認するように変更。
-- [x] RubyGemsから削除
-- [x] ミニテストランナーを設置 → 自作プログラムを一体化する(バージョンは限定的)
+- [x] RubyGemsから自作ライブラリ&アプリを削除、今後はGitHub Packagesに統一する。
+- [x] ミニテストランナーを内包 → 自作プログラムを一体化する(バージョンは限定的)
 - [x] 短絡を設置 → 自作プログラムを一体化する(バージョンは限定的)
-- [x] GitHub Actions、Ruby CI + PR時テストを走るようにした。simplecovもセット。
 - [x] GitHub package、bmiプロジェクトをGemfileに追加。適宜コメント化。
+- [x] 内包版、ミニテストランナーのMini/MiniW || Full/FullWの仕様を策定しました。
+
+#### 削除項目
+
+~RubyGemsにMITライセンスでOSS活動の集大成、GitHubにsponsorから寄付ができるように設置~
+
+~GitHub Actions、Ruby CI + PR時テストを走るようにした。simplecovもセット。~
 
 #### v1.2.6
 
 ```markdown
-# 依存ライブラリを分離、機能を使うときに別途インストール願います。
 feedjira
 httparty
 minitest-reporters
@@ -34,11 +37,13 @@ test-unit
 twitter
 ```
 
+※ 依存ライブラリ一覧、ビルドエラー時などに閲覧願います。
+
 #### 依存ライブラリインストール
 
 > gem install feedjira httparty minitest-reporters nokogiri pycall rake rspec rubocop ruby-debug-ide ruby-prof solargraph test-unit twitter
 
-※ 依存するのは自作ライブラリのみにします。
+※ 単体でインストールするとき、個別にします。
 
 #### [ 更新 ]
 
@@ -77,127 +82,73 @@ _Project install Example_
 _All Test Run_
 
 ```markdown
-    bundle exec ruby mini_test_runner.rb
-    ( ruby version 2.x.x need,use refinements methods. )
-
-    bundle exec ruby unit_test_runner.rb
-
-    rspec
-
-    bundle exec rake
+bundle exec ruby ./runner/mini.rb
+bundle exec ruby ./runner/full.rb
+rspec
+bundle exec rake
 ```
 
 _GitHub: zinbeijett (latest)_
 
 ```markdown
-   git clone https://github.com/takkii/zinbeijett.git
+git clone https://github.com/takkii/zinbeijett.git
 
-   cd zinbeijett
+cd zinbeijett
 
-   gem build zinbeijett.gemspec
+gem build zinbeijett.gemspec
 
-   gem install zinbeijett-1.1.8.1.gem
-   ※ zinbeijett-○.○.○.gemはビルドされたバージョンを参照
-   
-   Ruby_VERSION
-   rbenv インストール 3.0.0 2.7.2 動作 ○
-   homebrew インストール 3.0.0 動作 ○
-   
-   rbenvのruby-3.0.0でpycallがgcc-10を見つけられず
-   no such file directoryを示すならば、
-   
-   cd /usr/local/Cellar/gcc
-   ln -s 10.2.0_1 10.2.0
-   
-   gem install pycall
-   シンボリックリンクを貼ると通るようになる
+gem install zinbeijett-1.1.8.1.gem
+
+gem install zinbeijett --version "3.0.0.pre.2025.05.30"  
 ```
 
-_RubyGems: zinbeijett (Stable)_
-
-```markdown
-    gem install zinbeijett
-```
+[GitHub/RubyGemsレジストリの利用](https://docs.github.com/ja/packages/working-with-a-github-packages-registry/working-with-the-rubygems-registry)
 
 _zinbeijett、engine、tenji、romaji、tenji_log or shell in project_
 
 ```markdown
-    zinbeijett バージョン情報 ライセンス情報 ヘルプ情報 スタートページ
+zinbeijett バージョン情報 ライセンス情報 ヘルプ情報 スタートページ
 
-    engine 全文検索(=~) 全文検索(match) AND検索 NOT検索 OR検索 メールアドレス検索 GC表示 文字列カウント 作成者情報 
+aqua 全文検索(=~) 全文検索(match) AND検索 NOT検索 OR検索 メールアドレス検索 GC表示 文字列カウント 作成者情報 
 
-    カレンダー(今の暦) カレンダー(指定した暦) タイトル表示(RSS) サマリー表示(feedjira) タイトル表示(feedjira) 
+カレンダー(今の暦) カレンダー(指定した暦) タイトル表示(RSS) サマリー表示(feedjira) タイトル表示(feedjira) 
     
-    drubyレシーバ drubyライター(データ送り) バージョン情報 形態素解析 わかち書き わかち書き&ワードカウント
+drubyレシーバ drubyライター(データ送り) バージョン情報 形態素解析 わかち書き わかち書き&ワードカウント
 
-    つぶやきツール ログがとれるつぶやきツール 全文検索(match)の結果をログ書き出し ハッシュ値で暗号化   
+つぶやきツール ログがとれるつぶやきツール 全文検索(match)の結果をログ書き出し ハッシュ値で暗号化   
 
-    twitterへ投稿 TwitterのTL取得 サイコロを6回転がす ローマ字から点字出力　ローマ字から点字出力(ログ記録)
+twitterへ投稿 TwitterのTL取得 サイコロを6回転がす ローマ字から点字出力　ローマ字から点字出力(ログ記録)
 
-　　　　　　　　点字からローマ字出力　点字からカタカナ出力　ランナー（ローマ字、カタカナ）でまとめて出力
+点字からローマ字出力　点字からカタカナ出力　ランナー（ローマ字、カタカナ）でまとめて出力
 
-    speak zinbeiw複製(雨音からreader移植)
+speak zinbeiw複製(雨音からreader移植)
 ```
 
-[tubuyaki](https://github.com/takkii/tubuyaki) | [tubuyaki_gui](https://github.com/takkii/tubuyaki_gui) | [Twitter_tweet](https://github.com/takkii/Twitter_tweet)
+#### .envの入れ子
 
 ```markdown
-   ・ Ruby/Tkが動く環境が必要です。
+# 記入先
+consumer_key = ''
+consumer_secret = ''
+access_token = ''
+access_token_secret = ''
 
-   ・ UNIXであれば、
-     gem install tk
-     をします。tcl/tkがインストールされていれば入ります。
-     
-   ・ rbenvでtcl/tkを指定してビルドする方法もあります。
-   
-   ・ RubyGemsからTwitterを、
-     gem install twitter
-     などでインストールする必要があります。
+# 設定内容
+consumer_key = "登録したカスタマーキー"
+consumer_secret = "登録したカスタマーシークレットキー"
+access_token = "登録したアクセストークン"
+access_token_secret = "登録したアクセストークンシークレットキー"
 ```
-
-_環境構築_
-
-```markdown
-設定例
-
-$HOME/yml/setting.yml
-
-上記ディレクトリになるように配置してください。
-```
-
-_setting.ymlの設定_
-
-```markdown
-consumer_key: "登録したカスタマーキー"
-consumer_secret: "登録したカスタマーシークレットキー"
-access_token: "登録したアクセストークン"
-access_token_secret: "登録したアクセストークンシークレットキー"
-```
-
-[mecab_ruby_keitaiso](https://github.com/takkii/mecab_ruby_keitaiso)
-
-```markdown
-   ・rice、suihan、komeシェルをengineに取り込みました。
- 
-    ※zinbeijettのhelpオプションで使い方を確認しましょう。
- 
-   ・まずリンクから、mecab、mecab-ruby、nattoの環境構築をしましょう。
-
-    ※ 環境構築ができてないと動作しません。
-```
-
-[インストールエラー対処「Qiita記事」](https://qiita.com/takkii/items/af8b76ce4b3c591d86ab)
 
 ```ruby
-   zinbeijett users.
+# あるかも知れないメッセージ
+gem install pycall
 
-   $ gem install pycall
+env PYTHON_CONFIGURE_OPTS='--enable-shared' pyenv install 3.13.3
 
-   $ env PYTHON_CONFIGURE_OPTS='--enable-shared' pyenv install 3.9.9
+Python 3.13.3 already install N/ Still install Y/
 
-   → Python 3.9.9 already install N/ Still install Y/
-
-   ※ わからないときはとりあえずYを選びます...
+※ わからないときはとりあえずYを選びます...
 ```
 
 _百人一首、検索例_
@@ -368,79 +319,79 @@ oo
 
 > 濁点、半濁音、拗音、拗濁音、拗半濁音、未対応です。
 
-#### mini-test
+#### minitest
 
-> ruby mini_test_runner.rb
+> ruby ./runner/mini.rb
+
+```markdown
+Run options: --seed 61721
+
+# Running:
+
+........................bench_equal_algorithm_constant   0.000057        0.000029        0.000040    0.000032        0.000030
+.bench_kind_algorithm_constant   0.000038        0.000038        0.000033        0.000035   0.000038
+.bench_instance_algorithm_constant       0.000038        0.000026        0.000039        0.000029    0.000026
+.............
+
+Finished in 0.094395s, 413.1566 runs/s, 1652.6264 assertions/s.
+39 runs, 156 assertions, 0 failures, 0 errors, 0 skips
+```
+
+> ruby ./runner/full.rb
 
 ```markdown
 ~~~~~~~~~~~~~~~~~~~~~~~~~~ mini_test in filename list ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ minitest file load ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
------------------------- TimeStamp -------------------------
-
-時刻を表示 : 2021年11月13日 : 14時12分54秒 : 土曜日 : 霜月
-来年の1月1日まであと : 48日です
-令和3年11月13日 : R03.11.13
-
------------------------- TimeStamp -------------------------
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ minitest file load ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-./mini_test/mini_test_date.rb
-./mini_test/mini_test_encode.rb
-./mini_test/mini_test_method.rb
-./mini_test/mini_test_search.rb
-./mini_test/mini_test_sort.rb
-./mini_test/mini_test_tenji.rb
-./mini_test/mini_test_updown.rb
-./mini_test/mini_test_version.rb
-./mini_test/test_helper.rb
+C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_date.rb
+C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_encode.rb
+C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_method.rb
+C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_search.rb
+C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_sort.rb
+C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_updown.rb
+C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_version.rb
+C:/Users/username/GitLab/zinbeijett/mini_test/test_helper.rb
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ minitest file load ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~ mini_test in filename list ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-Started with run options --seed 46267
 
-MiniUnitSort
-  test_date                                                       PASS (0.00s)
+~~~~~~~~~~~~~~~~~~~~~~~~~~ mini_test in filename list ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-MiniUnitDate
-  test_date                                                       PASS (0.00s)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ minitest file load ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-MiniUnitEncode
-  test_encode                                                     PASS (0.00s)
+C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_benchmark.rb
+C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_date.rb
+C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_encode.rb
+C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_matcher.rb
+C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_method.rb
+C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_sort.rb
+C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_version.rb
 
-TenjiMakerTest
-  test_ni_wa_to_ri                                                PASS (0.00s)
-  test_ki_tu_ne                                                   PASS (0.00s)
-  test_a_hi_ru                                                    PASS (0.00s)
-  test_hi_yo_ko                                                   PASS (0.00s)
-  test_ki_ri_n                                                    PASS (0.00s)
-  test_A                                                          PASS (0.00s)
-  test_si_ma_u_ma                                                 PASS (0.00s)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ minitest file load ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-MiniUnitMethod
-  test_method                                                     PASS (0.00s)
+~~~~~~~~~~~~~~~~~~~~~~~~~~ mini_test in filename list ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Search
-  test_search                                                     PASS (0.00s)
 
-MiniUnitUpDown
-  test_updown                                                     PASS (0.00s)
+Run options: --seed 34876
 
-VersionTest
-  test_version                                                    PASS (0.00s)
+# Running:
 
-Finished in 0.00523s
-14 tests, 16 assertions, 0 failures, 0 errors, 0 skips
+....................................bench_equal_algorithm_constant       0.000036        0.000029    0.000030        0.000028        0.000030
+.bench_kind_algorithm_constant   0.000054        0.000028        0.000025        0.000025   0.000028
+.bench_instance_algorithm_constant       0.000038        0.000027        0.000025        0.000027    0.000026
+.
+
+Finished in 0.081147s, 480.6099 runs/s, 1922.4394 assertions/s.
+39 runs, 156 assertions, 0 failures, 0 errors, 0 skips
 ```
 
 > すべてPASSです。テストは通っています。
 
-### romaji + katakana (2021/11/27)
+### romaji + katakana
 
 ```markdown
 git clone git@github.com:takkii/zinbeijett.git
@@ -495,8 +446,6 @@ O
 
 ```
 
-
-
 ※ 50音で引数は最大10まで、逆変換はローマ字とカタカナに対応しました。あと、ランナーを追加しました。
 
 _※ WSL2、Linuxカーネル、MacOSなどUNIX環境を想定しています。Windows環境MSYS2などは空白が返ります。_
@@ -511,4 +460,4 @@ _UML図 (zinbeijett)_
 
 #### GitHub Package push (例)
 
-> gem push --key github --host https://rubygems.pkg.github.com/takkii zinbeijett-1.2.5.gem
+> gem push --key github --host https://rubygems.pkg.github.com/takkii zinbeijett-3.0.0.pre.2025.05.30.gem
