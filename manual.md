@@ -432,10 +432,6 @@ O
 
 ※ 50音で引数は最大10まで、逆変換はローマ字とカタカナに対応しました。あと、ランナーを追加しました。
 
-_UML図 (zinbeijett)_
-
-![zinbeijett_uml](https://github.com/takkii/zinbeijett/blob/main/out/zinbeijett/zinbeijett.png)
-
-#### GitHub Package push (例)
+#### GitHub Package CLI (例)
 
 > gem push --key github --host https://rubygems.pkg.github.com/takkii zinbeijett-3.0.0.pre.2025.05.30.gem
