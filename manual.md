@@ -19,7 +19,7 @@
 
 ~GitHub Actions、Ruby CI + PR時テストを走るようにした。simplecovもセット。~
 
-#### v1.2.6
+#### 依存ライブラリ一覧
 
 ```markdown
 feedjira
@@ -37,7 +37,7 @@ test-unit
 twitter
 ```
 
-※ 依存ライブラリ一覧、ビルドエラー時などに閲覧願います。
+※ ビルドエラー時などに閲覧願います。
 
 #### 依存ライブラリインストール
 
@@ -66,20 +66,9 @@ twitter
 10番目 k
 ```
 
-_※ 仕様が変われば更新。_
+### 全体的な仕様一覧
 
-### GitHub zinbeijett repo developments Start before,
-
-_Project install Example_
-
-```markdown
-    bundle install
-
-    bundle install --path .bundle
-    (use bundle exec command need.)
-```
-
-_All Test Run_
+#### All Test Run
 
 ```markdown
 bundle exec ruby ./runner/mini.rb
@@ -153,13 +142,8 @@ Python 3.13.3 already install N/ Still install Y/
 
 _百人一首、検索例_
 
-
-<s>git clone https://github.com/takkii/zinbeijett.git</s>
-
-<s>cd zinbeijett</s>
-
 ```markdown
-engine -h 花の色は
+aqua -h 花の色は
 ```
 
 ### 点字変換
