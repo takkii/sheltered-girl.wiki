@@ -92,6 +92,10 @@ gem install zinbeijett-3.0.0.pre.2025.05.30.gem
 gem install zinbeijett --version "3.0.0.pre.2025.05.30"  
 ```
 
+#### GitHub Package CLI (例)
+
+> gem push --key github --host https://rubygems.pkg.github.com/takkii zinbeijett-3.0.0.pre.2025.05.30.gem
+
 [GitHub/RubyGemsレジストリの利用](https://docs.github.com/ja/packages/working-with-a-github-packages-registry/working-with-the-rubygems-registry)
 
 _zinbeijett、engine、tenji、romaji、tenji_log or shell in project_
@@ -432,7 +436,3 @@ O
 ```
 
 ※ 50音で引数は最大10まで、逆変換はローマ字とカタカナに対応しました。あと、ランナーを追加しました。
-
-#### GitHub Package CLI (例)
-
-> gem push --key github --host https://rubygems.pkg.github.com/takkii zinbeijett-3.0.0.pre.2025.05.30.gem
