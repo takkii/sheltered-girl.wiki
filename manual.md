@@ -292,7 +292,7 @@ oo
 -o
 -o
 o-
-enji WA WO N
+tenji WA WO N
 --
 --
 o-
