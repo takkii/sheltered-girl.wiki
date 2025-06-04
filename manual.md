@@ -389,8 +389,8 @@ cd zinbeijett
 
 tenji_log A I U E O
 
-ruby romaji_runner.rb
-ruby katakana_runner.rb
+ruby ./runner/romaji.rb
+ruby ./runner/katakana.rb
 
 # CLI Stop is Ctrl+C.
 ```
