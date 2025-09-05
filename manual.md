@@ -14,6 +14,7 @@
 - [x] 内包版、短絡の仕様を策定しバージョン情報をミニテストランナーに表示しました。
 - [x] 内包版、GitHub package/bmiを取り込みました。
 - [x] 内包版、GitHub package/himekuriを取り込みました。
+- [x] zinbeijett → sheltered-girl、プロジェクト名が変わりました。
 
 #### 削除項目
 
