@@ -10,7 +10,6 @@
 - [x] RubyGemsから自作ライブラリ&アプリを削除、今後はGitHub Packagesに統一する。
 - [x] ミニテストランナーを内包 → 自作プログラムを一体化する。
 - [x] 短絡を設置 → 自作プログラムを一体化する。
-- [x] GitHub package、bmiプロジェクトをGemfileに追加。適宜コメント化。
 - [x] 内包版、ミニテストランナーのMini/MiniW | Full/FullWの仕様を策定しました。
 - [x] 内包版、短絡の仕様を策定しバージョン情報をミニテストランナーに表示しました。
 - [x] 内包版、GitHub package/bmiを取り込みました。
@@ -21,6 +20,8 @@
 ~RubyGemsにMITライセンスでOSS活動の集大成、GitHubにsponsorから寄付ができるように設置~
 
 ~GitHub Actions、Ruby CI + PR時テストを走るようにした。simplecovもセット。~
+
+~GitHub package、bmiプロジェクトをGemfileに追加。適宜コメント化。~
 
 #### 依存ライブラリ一覧
 
