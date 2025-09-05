@@ -1,1 +1,1 @@
-ようこそ、zinbeijettの[wiki](https://github.com/takkii/zinbeijett/wiki/manual)へ!
+ようこそ、sheltered-girlの[wiki](https://github.com/takkii/sheltered-girl/wiki/manual)へ!
