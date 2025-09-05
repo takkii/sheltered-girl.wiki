@@ -15,7 +15,7 @@
 - [x] 内包版、GitHub package/bmiを取り込みました。
 - [x] 内包版、GitHub package/himekuriを取り込みました。
 - [x] zinbeijett → sheltered-girl、プロジェクト名が変わりました。
-- [x] 内包版、GitHub package/zinbeiを取り込みました。
+- [x] 内包版、GitHub package/zinbeiのうちzinbeiwのみ取り込みました。
 
 ```markdown
 cannot load such file -- rinku (LoadError)
