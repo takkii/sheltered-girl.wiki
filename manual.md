@@ -141,9 +141,9 @@ access_token_secret = "登録したアクセストークンシークレットキ
 # あるかも知れないメッセージ
 gem install pycall
 
-env PYTHON_CONFIGURE_OPTS='--enable-shared' pyenv install 3.13.3
+env PYTHON_CONFIGURE_OPTS='--enable-shared' pyenv install 3.13.7
 
-Python 3.13.3 already install N/ Still install Y/
+Python 3.13.7 already install N/ Still install Y/
 
 ※ わからないときはとりあえずYを選びます...
 ```
