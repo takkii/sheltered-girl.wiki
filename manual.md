@@ -45,7 +45,7 @@ rinku
 sanitize
 ```
 
-※ ビルドエラー時などに閲覧願います。
+※ ライブラリが見つからないエラー時などに閲覧願います。
 
 #### 依存ライブラリインストール
 
@@ -55,7 +55,7 @@ pycall rake rspec rubocop ruby-debug-ide ruby-prof \
 solargraph test-unit twitter rinku sanitize
 ```
 
-※ ビルドエラーになっている依存ライブラリをみて、個別にインストールします。
+※ 実行時エラーになっている依存ライブラリをみて、個別にインストールします。
 
 #### [ 更新 ]
 
