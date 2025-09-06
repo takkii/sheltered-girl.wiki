@@ -49,9 +49,13 @@ sanitize
 
 #### 依存ライブラリインストール
 
-> gem install feedjira httparty minitest-reporters nokogiri pycall rake rspec rubocop ruby-debug-ide ruby-prof solargraph test-unit twitter rinku sanitize
+```markdown
+gem install feedjira httparty minitest-reporters nokogiri \
+pycall rake rspec rubocop ruby-debug-ide ruby-prof \
+solargraph test-unit twitter rinku sanitize
+```
 
-※ 単体でインストールするとき、個別にします。
+※ ビルドエラーになっている依存ライブラリをみて、個別にインストールします。
 
 #### [ 更新 ]
 
