@@ -49,13 +49,15 @@ ruby-prof
 solargraph
 test-unit
 twitter
+rinku
+sanitize
 ```
 
 ※ ビルドエラー時などに閲覧願います。
 
 #### 依存ライブラリインストール
 
-> gem install feedjira httparty minitest-reporters nokogiri pycall rake rspec rubocop ruby-debug-ide ruby-prof solargraph test-unit twitter
+> gem install feedjira httparty minitest-reporters nokogiri pycall rake rspec rubocop ruby-debug-ide ruby-prof solargraph test-unit twitter rinku sanitize
 
 ※ 単体でインストールするとき、個別にします。
 
