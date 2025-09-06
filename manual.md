@@ -17,14 +17,6 @@
 - [x] zinbeijett → sheltered-girl、プロジェクト名が変わりました。
 - [x] 内包版、GitHub package/zinbeiのうちzinbeiwのみ取り込みました。
 
-```markdown
-cannot load such file -- rinku (LoadError)
-```
-
-> gem install rinku
-
-※ 上記のように、足りない依存ライブラリをインストールしてください。
-
 #### 削除項目
 
 ~RubyGemsにMITライセンスでOSS活動の集大成、GitHubにsponsorから寄付ができるように設置~
