@@ -7,7 +7,6 @@
 - [x] オプションがないときに違うオプションを選択してください → 表示しないに変更。
 - [x] テスト項目をもう少し詳細にしていく → ファイルごとに設定した。
 - [x] benchmark.rbを削除。minitest/benchmarkで計測。ミニテストランナーで確認するように変更。
-- [x] RubyGemsから自作ライブラリ&アプリを削除、今後はGitHub Packagesに統一する。
 - [x] ミニテストランナーを内包 → 自作プログラムを一体化する。
 - [x] 短絡を設置 → 自作プログラムを一体化する。
 - [x] 内包版、ミニテストランナーのMini/MiniW | Full/FullWの仕様を策定しました。
@@ -16,6 +15,7 @@
 - [x] 内包版、GitHub package/himekuriを取り込みました。
 - [x] zinbeijett → sheltered-girl、プロジェクト名が変わりました。
 - [x] 内包版、GitHub package/zinbeiのうちzinbeiwのみ取り込みました。
+- [x] RubyGemsに再登録、sheltered-girlのみ更新していく。
 
 #### 削除項目
 
@@ -24,6 +24,8 @@
 ~GitHub Actions、Ruby CI + PR時テストを走るようにした。simplecovもセット。~
 
 ~GitHub package、bmiプロジェクトをGemfileに追加。適宜コメント化。~
+
+~RubyGemsから自作ライブラリ&アプリを削除、今後はGitHub Packagesに統一する。~
 
 #### 依存ライブラリ一覧
 
