@@ -16,6 +16,7 @@
 - [x] zinbeijett → sheltered-girl、プロジェクト名が変わりました。
 - [x] 内包版、GitHub package/zinbeiのうちzinbeiwのみ取り込みました。
 - [x] RubyGemsに再登録、sheltered-girlのみ更新していく。
+- [x] GitHub/nyasocom_frame, app-maker(private repo)を取り込みました。
 
 #### 削除項目
 
