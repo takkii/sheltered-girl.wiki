@@ -58,7 +58,7 @@ solargraph test-unit twitter rinku sanitize
 
 ※ 実行時エラーになっている依存ライブラリをみて、個別にインストールします。
 
-#### [ 更新 ]
+#### 実行時フォルダ内更新
 
 ```markdown
 ・ tenji、tenji_log、romaji、katakanaを追加
@@ -78,8 +78,6 @@ solargraph test-unit twitter rinku sanitize
 9番目 i
 10番目 k
 ```
-
-### 全体的な仕様一覧
 
 #### All Test Run
 
