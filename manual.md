@@ -618,14 +618,4 @@ O
 
 ※ 50音で引数は最大10まで、逆変換はローマ字とカタカナに対応しました。あと、ランナーを追加しました。
 
-#### rubocop
-
-```markdown
-# .rubocop.yml, .rubocop_todo.ymlが自動生成される。
-rubocop --auto-gen-config
-
-# 指摘箇所を自動で修正
-rubocop -a
-```
-
-※ SublimeLinter-rubocopの環境構築
+> sheltered-girlの概要は以上です。楽しいRubyプログラミングのお供にしてほしいですね。
