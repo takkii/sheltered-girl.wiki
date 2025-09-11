@@ -1,6 +1,12 @@
-### 仕様
+### 環境構築
 
-#### 実装完了項目
+> gem uninstall zinbei zinbeijett bmi himekuri
+
+> gem install sheltered-girl
+
+※ sheltered-girlは、rubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)に登録しました。
+
+#### 仕様 & 実装完了
 
 - [x] アルファベット27文字すべてオプションで作る。
 - [x] 全27種類 → 現在(2020/6/3)、残り9種類 → 全27種類オプション完成。
@@ -94,27 +100,7 @@ rspec
 bundle exec rake
 ```
 
-_GitHub: zinbeijett (latest)_
-
-```markdown
-git clone https://github.com/takkii/zinbeijett.git
-
-cd zinbeijett
-
-gem build zinbeijett.gemspec
-
-gem install zinbeijett-3.0.0.pre.2025.05.30.gem
-
-gem install zinbeijett --version "3.0.0.pre.2025.05.30"  
-```
-
-#### GitHub Package CLI (例)
-
-> gem push --key github --host https://rubygems.pkg.github.com/takkii zinbeijett-3.0.0.pre.2025.05.30.gem
-
-[GitHub/RubyGemsレジストリの利用](https://docs.github.com/ja/packages/working-with-a-github-packages-registry/working-with-the-rubygems-registry)
-
-_zinbeijett、engine、tenji、romaji、tenji_log or shell in project_
+#### 機能一覧
 
 ```markdown
 zinbeijett バージョン情報 ライセンス情報 ヘルプ情報 スタートページ
@@ -131,7 +117,7 @@ twitterへ投稿 TwitterのTL取得 サイコロを6回転がす ローマ字か
 
 点字からローマ字出力　点字からカタカナ出力　ランナー（ローマ字、カタカナ）でまとめて出力
 
-speak zinbeiw複製(雨音からreader移植)
+speak (zinbeiw複製: 雨音からreader移植) zinbeiw
 
 bmi測定　bmiのライセンス表示
 
