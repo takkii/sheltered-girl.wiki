@@ -26,16 +26,6 @@
 - [x] zinbeiw、NuberGameにバグあり、繰り返す数字を少なくすると遭遇しないことを手元で確認しました。
 - [x] zinbeiw、WordCount機能が動作していないため削除しました。
 
-#### 削除項目
-
-~RubyGemsにMITライセンスでOSS活動の集大成、GitHubにsponsorから寄付ができるように設置~
-
-~GitHub Actions、Ruby CI + PR時テストを走るようにした。simplecovもセット。~
-
-~GitHub package、bmiプロジェクトをGemfileに追加。適宜コメント化。~
-
-~RubyGemsから自作ライブラリ&アプリを削除、今後はGitHub Packagesに統一する。~
-
 #### 依存ライブラリ一覧
 
 ```markdown
