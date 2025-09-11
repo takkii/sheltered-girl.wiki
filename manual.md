@@ -107,9 +107,7 @@ twitterへ投稿 TwitterのTL取得 サイコロを6回転がす ローマ字か
 
 speak (zinbeiw複製: 雨音からreader移植) zinbeiw 入力待ちCLI (zinbeiから移植、一部修正)
 
-bmi測定　bmiのライセンス表示
-
-koyomi 日本時間で表示 来年まであと何日　日めくり数え番号　和暦
+bmi測定　bmiのライセンス表示 koyomi 日本時間で表示 来年まであと何日　日めくり数え番号　和暦
 ```
 
 #### .envの入れ子
