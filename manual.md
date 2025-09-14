@@ -23,7 +23,8 @@
 - [x] 内包版、GitHub package/zinbeiのうちzinbeiwのみ取り込みました。
 - [x] RubyGemsに再登録(2025/09/09)、sheltered-girlのみ更新していく。
 - [x] GitHub/nyasocom_frame, app-maker(private repo)を取り込みました。
-- [x] zinbeiw、NumberGameの繰り返す回数制限を解除と構造を調整し正確な挙動にしました。
+- [x] zinbeiw、NumberGameの内部構造を調整し正確な挙動にしました。
+- [x] zinbeiw、NumberGameの繰り返す回数制限を20回にしました。
 - [x] zinbeiw、WordCount機能が動作していないため削除しました。
 
 #### 依存ライブラリ一覧
