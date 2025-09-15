@@ -18,7 +18,7 @@
 - [x] 内包版、ミニテストランナーのMini/MiniW | Full/FullWの仕様を策定しました。
 - [x] 内包版、短絡の仕様を策定しバージョン情報をミニテストランナーに表示しました。
 - [x] 内包版、GitHub package/bmiを取り込みました。
-- [x] 内包版、GitHub package/himekuriを取り込みました。
+- [x] 内包版、GitHub package/himekuriを取り込み、zella.js/zella.tsを削除しました。
 - [x] zinbeijett → sheltered-girl、プロジェクト名が変わりました。
 - [x] 内包版、GitHub package/zinbeiのうちzinbeiwのみ取り込みました。
 - [x] RubyGemsに再登録(2025/09/09)、sheltered-girlのみ更新していく。
@@ -26,6 +26,7 @@
 - [x] zinbeiw、NumberGameの内部構造を調整し正確な挙動にしました。
 - [x] zinbeiw、NumberGameの繰り返す回数制限を20回にしました。
 - [x] zinbeiw、WordCount機能が動作していないため削除しました。
+- [x] warning: already initialized constantの警告文表示を回避しました。
 
 #### 依存ライブラリ一覧
 
