@@ -6,6 +6,8 @@
 
 ※ sheltered-girlは、rubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)に登録しました。
 
+_現在バージョン: V4.0.4.0_
+
 #### 仕様 & 実装完了
 
 - [x] アルファベット27文字すべてオプションで作る。
