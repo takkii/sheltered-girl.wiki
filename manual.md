@@ -28,6 +28,7 @@ _現在バージョン: V4.0.4.0_
 - [x] zinbeiw、NumberGameの内部構造を調整し正確な挙動にしました。
 - [x] zinbeiw、NumberGameの繰り返す回数制限を20回にしました。
 - [x] zinbeiw、WordCount機能が動作していないため削除しました。
+- [x] zinbeiwを削除、speakに機能を統合しました。
 - [x] warning: already initialized constantの警告文表示を回避しました。
 
 #### 依存ライブラリ一覧
