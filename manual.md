@@ -110,7 +110,7 @@ twitterへ投稿 TwitterのTL取得 サイコロを6回転がす ローマ字か
 
 点字からローマ字出力　点字からカタカナ出力　ランナー（ローマ字、カタカナ）でまとめて出力
 
-speak (zinbeiw複製: 雨音からreader移植) zinbeiw 入力待ちCLI (zinbeiから移植、一部修正)
+speak 入力待ちCLI 修正版zinbeiwを移植 全機能を統合
 
 bmi測定　bmiのライセンス表示 koyomi 日本時間で表示 来年まであと何日　日めくり数え番号　和暦
 ```
