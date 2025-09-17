@@ -30,7 +30,7 @@ _現在バージョン: V4.0.4.3_
 - [x] zinbeiw、WordCount機能が動作していないため削除しました。
 - [x] zinbeiwを削除、speakに機能を統合しました。
 - [x] warning: already initialized constantの警告文表示を回避しました。
-- [x] 短絡に実験的機能を追加しました。
+- [x] 短絡に実験的機能tanraku_matchを追加しました。
 
 #### 依存ライブラリ一覧
 
