@@ -6,7 +6,7 @@
 
 ※ sheltered-girlは、rubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)に登録しました。
 
-_現在バージョン: V4.0.4.2_
+_現在バージョン: V4.0.4.3_
 
 #### 仕様 & 実装完了
 
@@ -30,6 +30,7 @@ _現在バージョン: V4.0.4.2_
 - [x] zinbeiw、WordCount機能が動作していないため削除しました。
 - [x] zinbeiwを削除、speakに機能を統合しました。
 - [x] warning: already initialized constantの警告文表示を回避しました。
+- [x] 短絡に実験的機能を追加しました。
 
 #### 依存ライブラリ一覧
 
