@@ -6,7 +6,7 @@
 
 ※ sheltered-girlは、rubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)に登録しました。
 
-_現在バージョン: V4.0.5_
+_現在バージョン: V4.0.6_
 
 #### 仕様 & 実装完了
 
