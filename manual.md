@@ -1,7 +1,5 @@
 ### 環境構築
 
-> gem uninstall zinbei zinbeijett bmi himekuri
-
 > gem install sheltered-girl grouse
 
 ※ sheltered-girlは、rubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)に登録しました。
