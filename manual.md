@@ -32,6 +32,7 @@ _現在バージョン: V4.0.6_
 - [x] warning: already initialized constantの警告文表示を回避しました。
 - [x] 短絡に実験的機能tanraku_matchを追加しました。
 - [x] speak、Windows環境では動きません。短絡ライブラリで止めてあります。(v4.0.5 ～)
+- [x] rubygems/grouse、依存ライブラリを追加しました。(v4.0.6 ~)
 
 #### 依存ライブラリ一覧
 
