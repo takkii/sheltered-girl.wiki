@@ -85,7 +85,7 @@ heat -h
 
 #### 依存ライブラリ一覧
 
-```markdown
+```ruby
 feedjira
 httparty
 minitest-reporters
@@ -107,7 +107,7 @@ sanitize
 
 #### 依存ライブラリインストール
 
-```markdown
+```ruby
 gem install feedjira httparty minitest-reporters nokogiri \
 pycall rake rspec rubocop ruby-debug-ide ruby-prof \
 solargraph test-unit twitter rinku sanitize
@@ -117,7 +117,7 @@ solargraph test-unit twitter rinku sanitize
 
 #### 実行時フォルダ内更新
 
-```markdown
+```ruby
 ・ tenji、tenji_log、romaji、katakanaを追加
 
 # log/tenji_*.txt
@@ -138,7 +138,7 @@ solargraph test-unit twitter rinku sanitize
 
 #### All Test Run
 
-```markdown
+```ruby
 bundle exec ruby ./runner/mini.rb
 bundle exec ruby ./runner/full.rb
 rspec
@@ -147,7 +147,7 @@ bundle exec rake
 
 #### 機能一覧
 
-```markdown
+```ruby
 zinbeijett バージョン情報 ライセンス情報 ヘルプ情報 スタートページ
 
 aqua 全文検索(=~) 全文検索(match) AND検索 NOT検索 OR検索 メールアドレス検索 GC表示 文字列カウント 作成者情報 
@@ -169,7 +169,7 @@ bmi測定　bmiのライセンス表示 koyomi 日本時間で表示 来年ま�
 
 #### .envの入れ子
 
-```markdown
+```dotenv
 # 記入先
 consumer_key = ''
 consumer_secret = ''
@@ -196,13 +196,13 @@ Python 3.13.7 already install N/ Still install Y/
 
 _百人一首、検索例_
 
-```markdown
+```ruby
 aqua -h 花の色は
 ```
 
 ### 点字変換
 
-```markdown
+```ruby
 tenji A I U E O
 o-
 --
@@ -359,7 +359,7 @@ oo
 
 #### bmi
 
-```markdown
+```ruby
 # 例
 bmi 101.5 1.75
 ```
@@ -368,7 +368,7 @@ bmi 101.5 1.75
 
 #### bmi-license -l | license
 
-```markdown
+```ruby
 ------------------------- LICENSE --------------------------
 
 The MIT License
@@ -405,7 +405,7 @@ OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 #### bmi-license -r | read
 
-```markdown
+```ruby
 ------------------------- LICENSE --------------------------
 
 
@@ -469,7 +469,7 @@ Copyright (c) 2024 - 2025 Takayuki Kamiyama
 
 #### bmi
 
-```markdown
+```ruby
 ---------------------------STATUS---------------------------
 
 BMI_VERSION : 1.0.3.2-2025.09.06
@@ -483,7 +483,7 @@ Copyright (c) 2024 - 2025 Takayuki Kamiyama
 
 #### koyomi
 
-```markdown
+```ruby
 時刻を表示 : 2025年09月06日 : 07時09分28秒 : 土曜日
 来年の1月1日まであと: 116 日です
 令和7年9月6日 : R07.09.06
@@ -493,7 +493,8 @@ Copyright (c) 2024 - 2025 Takayuki Kamiyama
 
 #### koyomi -h
 
-```markdown----------------------------HELP----------------------------
+```ruby
+----------------------------HELP----------------------------
 
 koyomi
 
@@ -548,7 +549,7 @@ koyomi -p
 
 > ruby ./runner/mini.rb
 
-```markdown
+```ruby
 Run options: --seed 61721
 
 # Running:
@@ -564,7 +565,7 @@ Finished in 0.094395s, 413.1566 runs/s, 1652.6264 assertions/s.
 
 > ruby ./runner/full.rb
 
-```markdown
+```ruby
 ~~~~~~~~~~~~~~~~~~~~~~~~~~ mini_test in filename list ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ minitest file load ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -618,7 +619,7 @@ Finished in 0.081147s, 480.6099 runs/s, 1922.4394 assertions/s.
 
 ### romaji + katakana
 
-```markdown
+```ruby
 git clone git@github.com:takkii/zinbeijett.git
 
 cd zinbeijett
@@ -633,7 +634,7 @@ ruby ./runner/katakana.rb
 
 > romaji log/tenji_a.txt
 
-```markdown
+```ruby
 
 A
 
@@ -641,7 +642,7 @@ A
 
 > romaji log/tenji_b.txt
 
-```markdown
+```ruby
 
 I
 
@@ -649,7 +650,7 @@ I
 
 > romaji log/tenji_g.txt
 
-```markdown
+```ruby
 
 U
 
@@ -657,7 +658,7 @@ U
 
 > romaji log/tenji_d.txt
 
-```markdown
+```ruby
 
 E
 
@@ -665,7 +666,7 @@ E
 
 > romaji log/tenji_e.txt
 
-```markdown
+```ruby
 
 O
 
