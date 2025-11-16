@@ -29,8 +29,58 @@ _現在バージョン: V4.0.6_
 - [x] zinbeiwを削除、speakに機能を統合しました。
 - [x] warning: already initialized constantの警告文表示を回避しました。
 - [x] 短絡に実験的機能tanraku_matchを追加しました。
-- [x] speak、Windows環境では動きません。短絡ライブラリで止めてあります。(v4.0.5 ～)
-- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、依存ライブラリを追加しました。(v4.0.6 ~)
+- [x] speak、Windows環境では動きません。短絡ライブラリで止めてあります。(v4.0.5)
+- [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、依存ライブラリを追加しました。(v4.0.6)
+- [x] rubygems/grouseに合わせて、sheltered-girlも作り変えheatコマンドに新機能を追加しました。(v4.0.7)
+
+#### heatコマンドの説明
+
+```ruby
+# nyasocom framework information
+heat
+
+# version notation
+heat -v
+
+# nyasocom_oss project template generated
+heat ichi
+
+# nyasocom2 project template generated
+heat ni
+
+# nyasocom_sun_pg_win project template generated
+heat sun
+
+# nyasocom_sun_app project template generated
+heat app
+
+# template generation for nyasocom_oss
+heat new [Folder_Name]
+heat new example
+
+# template generation for nyasocom2
+heat cook [Folder_Name]
+heat cook example
+
+# template generation for nyasocom_sun_pg_win
+heat create [Folder_Name]
+heat create example
+
+# nyasocom_pg project template generated
+heat db postgresql
+heat db --pg
+
+# github project templete generated
+heat make nyasocom takkii nyasocom_oss
+> heat コマンド名 作成するプロジェクト名 GitHubユーザ名 GitHubから複製するプロジェクト名
+
+# github project templete generated + branch_name
+heat branch nyasocom takkii nyasocom_oss main
+> heat コマンド名 作成するプロジェクト名 GitHubユーザ名 GitHubから複製するプロジェクト名 指定ブランチ名
+
+# HELP
+heat -h
+```
 
 #### 依存ライブラリ一覧
 
