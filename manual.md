@@ -4,7 +4,7 @@
 
 依存ライブラリでrubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)は自動的にインストールされます。
 
-_現在バージョン: V4.0.7_
+_現在バージョン: V4.0.7.1_
 
 #### 仕様 & 実装完了
 
@@ -32,6 +32,7 @@ _現在バージョン: V4.0.7_
 - [x] speak、Windows環境では動きません。短絡ライブラリで止めてあります。(v4.0.5)
 - [x] rubygems/[grouse](https://rubygems.org/gems/grouse)、依存ライブラリを追加しました。(v4.0.6)
 - [x] rubygems/grouseに合わせて、sheltered-girlも作り変えheatコマンドに新機能を追加しました。(v4.0.7)
+- [x] sheltered-girl、bmi/encoding_styleが重複していたので調整しました。(v4.0.7.1)
 
 #### heatコマンドの説明
 
