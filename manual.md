@@ -1,10 +1,10 @@
 ### 環境構築
 
-> gem install sheltered-girl grouse
+> gem install grouse
 
-※ sheltered-girlは、rubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)に登録しました。
+依存ライブラリでrubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)は自動的にインストールされます。
 
-_現在バージョン: V4.0.6_
+_現在バージョン: V4.0.7_
 
 #### 仕様 & 実装完了
 
