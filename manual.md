@@ -37,49 +37,49 @@ _現在バージョン: V4.0.7.1_
 #### heatコマンドの説明
 
 ```ruby
-# nyasocom framework information
+# カスタムフレームワーク情報
 heat
 
-# version notation
+# カスタムフレームワークバージョン情報
 heat -v
 
-# nyasocom_oss project template generated
+# nyasocom_ossプロジェクトをひな形として生成
 heat ichi
 
-# nyasocom2 project template generated
+# nyasocom2プロジェクトをひな形として生成
 heat ni
 
-# nyasocom_sun_pg_win project template generated
+# nyasocom_sun_pg_winプロジェクトをひな形として生成
 heat sun
 
-# nyasocom_sun_app project template generated
+# nyasocom_sun_appプロジェクトをひな形として生成
 heat app
 
-# template generation for nyasocom_oss
-heat new [Folder_Name]
+# nyasocom_ossをプロジェクト名を指定してひな形として生成
+heat new 割り当てるプロジェクト名
 heat new example
 
-# template generation for nyasocom2
-heat cook [Folder_Name]
+# nyasocom2をプロジェクト名を指定してひな形として生成
+heat cook 割り当てるプロジェクト名
 heat cook example
 
-# template generation for nyasocom_sun_pg_win
-heat create [Folder_Name]
+# nyasocom_sun_pg_winをプロジェクト名を指定してひな形として生成
+heat create 割り当てるプロジェクト名
 heat create example
 
-# nyasocom_pg project template generated
+# nyasocom_pgをプロジェクト名を指定してひな形として生成
 heat db postgresql
 heat db --pg
 
-# github project templete generated
+# github projectをプロジェクト名を指定してひな形として生成
 heat make nyasocom takkii nyasocom_oss
 > heat コマンド名 作成するプロジェクト名 GitHubユーザ名 GitHubから複製するプロジェクト名
 
-# github project templete generated + branch_name
+# github projectをプロジェクト名とブランチ名を指定してひな形として生成
 heat branch nyasocom takkii nyasocom_oss main
 > heat コマンド名 作成するプロジェクト名 GitHubユーザ名 GitHubから複製するプロジェクト名 指定ブランチ名
 
-# HELP
+# カスタムフレームワークヘルプを出力
 heat -h
 ```
 
