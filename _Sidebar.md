@@ -1,1 +1,1 @@
-_MITライセンス_
+_Black Dragon in Summons 🐲_
