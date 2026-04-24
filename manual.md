@@ -4,7 +4,7 @@
 
 依存ライブラリでrubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)は自動的にインストールされます。
 
-_現在バージョン: V4.0.7.2_
+_現在バージョン: V4.0.7.3_
 
 #### 仕様 & 実装完了
 
@@ -34,6 +34,7 @@ _現在バージョン: V4.0.7.2_
 - [x] rubygems/grouseに合わせて、sheltered-girlも作り変えheatコマンドに新機能を追加しました。(v4.0.7)
 - [x] sheltered-girl、bmi/encoding_styleが重複していたので調整しました。(v4.0.7.1)
 - [x] heatコマンド、出力結果を調整しました。(v4.0.7.2)
+- [x] sheltered-girlコマンド、リファクタリングしました。(v4.0.7.3)
 
 #### heatコマンドの説明
 
@@ -675,4 +676,4 @@ O
 
 ※ 50音で引数は最大10まで、逆変換はローマ字とカタカナに対応しました。あと、ランナーを追加しました。
 
-> sheltered-girl、個人的な活動(10年余り)の集大成です。MITライセンスを守ってお使いください。
+> sheltered-girl、MITライセンスを守ってお使いください。
