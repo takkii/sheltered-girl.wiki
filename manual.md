@@ -4,7 +4,7 @@
 
 依存ライブラリでrubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)は自動的にインストールされます。
 
-_現在バージョン: V4.0.7.3_
+_現在バージョン: V4.0.7.5_
 
 #### 仕様 & 実装完了
 
