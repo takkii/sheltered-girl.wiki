@@ -4,7 +4,7 @@
 
 依存ライブラリでrubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)は自動的にインストールされます。
 
-_現在バージョン: V4.0.7.7_
+_現在バージョン: V4.0.7.8_
 
 #### 仕様 & 実装完了
 
@@ -39,6 +39,7 @@ _現在バージョン: V4.0.7.7_
 - [x] 既存dateライブラリ上書きのため。(v4.0.7.5) yanked
 - [x] aqua -rを日付表示機能にしました。bmi機能を元に戻しました。(v4.0.7.6)
 - [x] 機能の割り当てを解除しました。-bコマンドに新規機能を開発したら割り当てます。(v4.0.7.7)
+- [x] himekuri2、-bコマンドに移植し環境別に割り当てました。(v4.0.7.8)
 
 #### heatコマンドの説明
 
@@ -107,6 +108,7 @@ test-unit
 twitter
 rinku
 sanitize
+rice
 ```
 
 ※ ライブラリが見つからないエラー時などに閲覧願います。
@@ -116,12 +118,12 @@ sanitize
 ```ruby
 gem install feedjira httparty minitest-reporters nokogiri \
 pycall rake rspec rubocop ruby-debug-ide ruby-prof \
-solargraph test-unit twitter rinku sanitize
+solargraph test-unit twitter rinku sanitize rice
 ```
 
 ※ 実行時エラーになっている依存ライブラリをみて、個別にインストールします。
 
-#### rice手動ビルド
+#### riceのリビルド
 
 ```markdown
 cd lib
@@ -129,7 +131,7 @@ ruby extconf.rb
 make
 ```
 
-_※ 参照先: [Rice 3.0.0](https://ruby-rice.github.io/3.x/)_
+_※ 参照先: [Rice_3.0.0](https://ruby-rice.github.io/3.x/)_
 
 #### 実行時フォルダ内更新
 
