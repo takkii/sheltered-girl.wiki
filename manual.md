@@ -121,6 +121,16 @@ solargraph test-unit twitter rinku sanitize
 
 ※ 実行時エラーになっている依存ライブラリをみて、個別にインストールします。
 
+#### rice手動ビルド
+
+```markdown
+cd lib
+ruby extconf.rb
+make
+```
+
+_※ 参照先: [Rice 3.0.0](https://ruby-rice.github.io/3.x/)_
+
 #### 実行時フォルダ内更新
 
 ```ruby
