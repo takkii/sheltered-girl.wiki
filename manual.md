@@ -1,5 +1,7 @@
 ### 環境構築
 
+※ プロジェクトのイラストは、にゃそこん弐です。
+
 > gem install grouse
 
 依存ライブラリを解消することで、rubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)はインストール完了です✅️
