@@ -4,7 +4,7 @@
 
 依存ライブラリでrubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)は自動的にインストールされます。
 
-_現在バージョン: V4.0.7.9_
+_現在バージョン: V4.0.7.10_
 
 #### 仕様 & 実装完了
 
@@ -41,6 +41,7 @@ _現在バージョン: V4.0.7.9_
 - [x] 機能の割り当てを解除しました。-bコマンドに新規機能を開発したら割り当てます。(v4.0.7.7)
 - [x] himekuri2、-bコマンドに移植し環境別に割り当てました。(v4.0.7.8)
 - [x] 依存ライブラリ、bunlderのバージョンを2.6.x → 4.0.xに更新しました。(v4.0.7.9)
+- [x] リファクタリング、riceのWindows不要化、himekuri2の生成先変更とライブラリ手動で移動する必要あり。(v4.0.7.10)
 
 #### heatコマンドの説明
 
@@ -124,12 +125,20 @@ solargraph test-unit twitter rinku sanitize rice
 
 ※ 実行時エラーになっている依存ライブラリをみて、個別にインストールします。
 
-#### riceのリビルド
+#### himekuri2ビルド
+
+- WSL2などUnix限定
 
 ```markdown
-cd lib
+# フォルダ移動
+cd lib/himekuri2
+
+# 生成
 ruby extconf.rb
 make
+
+# クリア
+make distclean
 ```
 
 _※ 参照先: [Rice_3.0.0](https://ruby-rice.github.io/3.x/)_
