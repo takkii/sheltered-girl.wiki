@@ -143,7 +143,7 @@ make
 make distclean
 ```
 
-_※ 参照先: [Rice_3.0.0](https://ruby-rice.github.io/3.x/)_
+_※ 参照先: [Rice](https://ruby-rice.github.io/3.x/) 3.x_
 
 #### 実行時フォルダ内更新
 
