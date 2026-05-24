@@ -711,7 +711,7 @@ O
 #### sheltered-girlのJSONデータをポストする機能
 
 ```markdown
-# sheltered-girl -p 'ポストするJSONデータ' 'ポスト先URL'
+# sheltered-girl -p/post 'ポストするJSONデータ' 'ポスト先URL'
 sheltered-girl -p '~/newworld/json/data.json' 'http://localhost:1337/datas'
 ```
 
