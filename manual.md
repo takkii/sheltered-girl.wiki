@@ -6,7 +6,7 @@
 
 依存ライブラリを解消することで、rubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)はインストール完了です✅️
 
-_現在バージョン: V4.0.8_
+_現在バージョン: V4.0.8.1_
 
 #### 仕様 & 実装完了
 
@@ -45,7 +45,8 @@ _現在バージョン: V4.0.8_
 - [x] 依存ライブラリ、bunlderのバージョンを2.6.x → 4.0.xに更新しました。(v4.0.7.9)
 - [x] リファクタリング、riceのWindows不要化、UNIX環境でrice手動インストールとビルド必要あり。(v4.0.7.10)
 - [x] リファクタリング、himekuri2ライブラリのrequire PATHを変更と複製ファイルの削除。(v4.0.7.11)
-- [x] sheltered-girl、-p postコマンドを追加、JSONデータをポストします。(v4.0.8)
+- [x] sheltered-girl、-p/postコマンドを追加、JSONデータをポストします。(v4.0.8)
+- [x] リファクタリング、sheltered-girlの-p/postコマンドを調整しました。(v4.0.8.1)
 
 #### heatコマンドの説明
 
