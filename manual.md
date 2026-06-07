@@ -713,11 +713,19 @@ O
 
 ※ 50音で引数は最大10まで、逆変換はローマ字とカタカナに対応しました。あと、ランナーを追加しました。
 
-#### sheltered-girlのJSONデータをポストする機能
+#### JSONデータをポストする機能
+
+```markdown
+# curlコマンド
+cd ~/newworld/json
+curl -X POST -H "Content-Type: application/json" -d @data.json http://localhost:1337/datas
+```
 
 ```markdown
 # sheltered-girl -p/post ポストするJSONデータ ポスト先URL
 sheltered-girl -p ~/newworld/json/data.json http://localhost:1337/datas
 ```
 
-> sheltered-girl、無保証です。MITライセンスを守ってください。
+※ sheltered-girlのポスト機能が使い勝手がよいと思います。ポストする対象は節度や法令を守ってください。
+
+> sheltered-girlは無保証です。MITライセンスを守ってください。
