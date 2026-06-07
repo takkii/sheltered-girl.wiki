@@ -726,6 +726,6 @@ curl -X POST -H "Content-Type: application/json" -d @data.json http://localhost:
 sheltered-girl -p ~/newworld/json/data.json http://localhost:1337/datas
 ```
 
-※ sheltered-girlのポスト機能が使い勝手がよいと思います。ポストする対象は節度や法令を守ってください。
+_※ sheltered-girlのポスト機能が使い勝手がよいと思います。ポストする対象は節度や法令を守ってください。_
 
 > sheltered-girlは無保証です。MITライセンスを守ってください。
