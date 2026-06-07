@@ -6,7 +6,7 @@
 
 依存ライブラリを解消することで、rubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)はインストール完了です✅️
 
-_現在バージョン: V4.0.8.1_
+_現在バージョン: V4.0.8.2_
 
 #### 仕様 & 実装完了
 
@@ -47,6 +47,7 @@ _現在バージョン: V4.0.8.1_
 - [x] リファクタリング、himekuri2ライブラリのrequire PATHを変更と複製ファイルの削除。(v4.0.7.11)
 - [x] sheltered-girl、-p/postコマンドを追加、JSONデータをポストします。(v4.0.8)
 - [x] リファクタリング、sheltered-girlの-p/postコマンドを調整しました。(v4.0.8.1)
+- [x] リファクタリング、heatコマンドのpurplehaze対応とhyokaproject追加。(v4.0.8.2)
 
 #### heatコマンドの説明
 
@@ -63,8 +64,11 @@ heat ichi
 # nyasocom2プロジェクトをひな形として生成
 heat ni
 
-# nyasocom_sun_pg_winプロジェクトをひな形として生成
-heat sun
+# purplehazeプロジェクトをひな形として生成
+heat purple
+
+# hyokaprojectプロジェクトをひな形として生成
+heat hyoka
 
 # nyasocom_sun_appプロジェクトをひな形として生成
 heat app
@@ -77,7 +81,7 @@ heat new example
 heat cook 割り当てるプロジェクト名
 heat cook example
 
-# nyasocom_sun_pg_winをプロジェクト名を指定してひな形として生成
+# purplehazeをプロジェクト名を指定してひな形として生成
 heat create 割り当てるプロジェクト名
 heat create example
 
