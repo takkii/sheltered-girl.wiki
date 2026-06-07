@@ -716,7 +716,7 @@ O
 #### JSONデータをポストする機能
 
 ```markdown
-# curlコマンド
+# コマンドプロンプトを想定
 cd ~/newworld/json
 curl -X POST -H "Content-Type: application/json" -d @data.json http://localhost:1337/datas
 ```
