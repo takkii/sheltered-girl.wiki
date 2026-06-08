@@ -6,7 +6,7 @@
 
 依存ライブラリを解消することで、rubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)はインストール完了です✅️
 
-_現在バージョン: V4.0.8.2_
+_現在バージョン: V4.0.8.3_
 
 #### 仕様 & 実装完了
 
