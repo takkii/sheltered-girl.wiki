@@ -48,57 +48,58 @@ _現在バージョン: V4.0.8.2_
 - [x] sheltered-girl、-p/postコマンドを追加、JSONデータをポストします。(v4.0.8)
 - [x] リファクタリング、sheltered-girlの-p/postコマンドを調整しました。(v4.0.8.1)
 - [x] リファクタリング、heatコマンドのpurplehaze対応とhyokaproject追加。(v4.0.8.2)
+- [x] リファクタリングを行いました。(v4.0.8.3)
 
 #### heatコマンドの説明
 
 ```ruby
 # カスタムフレームワーク情報
-heat
+heats
 
 # カスタムフレームワークバージョン情報
-heat -v
+heats -v
 
 # nyasocom_ossプロジェクトをひな形として生成
-heat ichi
+heats oss
 
 # nyasocom2プロジェクトをひな形として生成
-heat ni
+heats two
 
 # purplehazeプロジェクトをひな形として生成
-heat purple
+heats purple
 
 # hyokaprojectプロジェクトをひな形として生成
-heat hyoka
+heats hyoka
 
 # nyasocom_sun_appプロジェクトをひな形として生成
-heat app
+heats app
 
 # nyasocom_ossをプロジェクト名を指定してひな形として生成
-heat new 割り当てるプロジェクト名
-heat new example
+heats new 割り当てるプロジェクト名
+heats new example
 
 # nyasocom2をプロジェクト名を指定してひな形として生成
-heat cook 割り当てるプロジェクト名
-heat cook example
+heats cook 割り当てるプロジェクト名
+heats cook example
 
 # purplehazeをプロジェクト名を指定してひな形として生成
-heat create 割り当てるプロジェクト名
-heat create example
+heats create 割り当てるプロジェクト名
+heats create example
 
 # nyasocom_pgをプロジェクト名を指定してひな形として生成
-heat db postgresql
-heat db --pg
+heats db postgresql
+heats db --pg
 
 # github projectをプロジェクト名を指定してひな形として生成
 heat make nyasocom takkii nyasocom_oss
-> heat コマンド名 作成するプロジェクト名 GitHubユーザ名 GitHubから複製するプロジェクト名
+> heats コマンド名 作成するプロジェクト名 GitHubユーザ名 GitHubから複製するプロジェクト名
 
 # github projectをプロジェクト名とブランチ名を指定してひな形として生成
-heat branch nyasocom takkii nyasocom_oss main
+heats branch nyasocom takkii nyasocom_oss main
 > heat コマンド名 作成するプロジェクト名 GitHubユーザ名 GitHubから複製するプロジェクト名 指定ブランチ名
 
 # カスタムフレームワークヘルプを出力
-heat -h
+heats -h
 ```
 
 #### 依存ライブラリ一覧
@@ -203,7 +204,7 @@ twitterへ投稿 TwitterのTL取得 サイコロを6回転がす ローマ字か
 
 speak 入力待ちCLI 修正版zinbeiwを移植 全機能を統合
 
-bmi測定　bmiのライセンス表示 koyomi 日本時間で表示 来年まであと何日　日めくり数え番号　和暦
+bmi測定　bmiのライセンス表示(2種類あり、1種類は疑似catコマンド) koyomi 日本時間で表示 来年まであと何日　日めくり数え番号　和暦
 ```
 
 #### .envの入れ子
@@ -405,14 +406,17 @@ bmi 101.5 1.75
 
 > OverWeight(Lv.2) : 33.1
 
-#### bmi-license -l | license
+#### bmi-license -l | license LICENSE.txt
+
+※ 実行前、sheltered-girlプロジェクト直下に移動
 
 ```ruby
-------------------------- LICENSE --------------------------
+----------------------- READING LIST -----------------------
 
 The MIT License
 
-Copyright (c) 2013-2025 Takayuki Kamiyama
+Copyright © 2025 Takayuki Kamiyama
+Copyright © 2026 Team 'Red Eyes, Black Dragon.'
 
 Permission is hereby granted, free of charge,
 to any person obtaining a copy of this software and
@@ -439,7 +443,7 @@ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE
 OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-------------------------- LICENSE --------------------------
+----------------------- READING LIST -----------------------
 ```
 
 #### bmi-license -r | read
@@ -726,6 +730,6 @@ curl -X POST -H "Content-Type: application/json" -d @data.json http://localhost:
 sheltered-girl -p ~/newworld/json/data.json http://localhost:1337/datas
 ```
 
-_※ sheltered-girlのポスト機能が使い勝手がよいと思います。ポストする対象は節度や法令を守ってください。_
+_※ sheltered-girl/curlコマンド、結果は同じです。ポストする対象は節度や法令を守ってください。_
 
 > sheltered-girlは無保証です。MITライセンスを守ってください。
