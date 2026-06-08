@@ -641,9 +641,8 @@ O
 #### JSONデータをポストする機能
 
 ```markdown
-# コマンドプロンプトを想定
-cd ~/newworld/json
-curl -X POST -H "Content-Type: application/json" -d @data.json http://localhost:1337/datas
+# powershell
+curl -X POST -H "Content-Type: application/json" -d "@C:/Users/user/newworld/json/data.json" http://localhost:1337/datas
 ```
 
 ```markdown
