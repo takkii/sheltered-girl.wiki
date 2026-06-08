@@ -1,6 +1,6 @@
-### 環境構築
+### sheltered-girlのwikiです。
 
-※ プロジェクトのイラストは、にゃそこん弐です。
+※ イラストは、にゃそこん弐です。
 
 > gem install grouse
 
@@ -8,7 +8,7 @@
 
 _現在バージョン: V4.0.8.3_
 
-#### 仕様 & 実装完了
+#### 実装完了
 
 - [x] アルファベット27文字すべてオプションで作る。
 - [x] 全27種類 → 現在(2020/6/3)、残り9種類 → 全27種類オプション完成。
@@ -50,7 +50,7 @@ _現在バージョン: V4.0.8.3_
 - [x] リファクタリング、heatコマンドのpurplehaze対応とhyokaproject追加。(v4.0.8.2)
 - [x] リファクタリングを行いました。(v4.0.8.3)
 
-#### heatコマンドの説明
+#### nyasocom_frameの説明
 
 ```ruby
 # カスタムフレームワーク情報
@@ -522,8 +522,6 @@ Copyright (c) 2024 - 2026 Takayuki Kamiyama
 ---------------------------STATUS---------------------------
 ```
 
-※ GitHub package版bmiから移植しました。
-
 #### koyomi
 
 ```ruby
@@ -586,87 +584,10 @@ koyomi -p
 ----------------------------HELP----------------------------
 ```
 
-※ GitHub package版himekuriから移植しました。
-
-#### minitest
-
-> ruby ./runner/mini.rb
-
-```ruby
-Run options: --seed 61721
-
-# Running:
-
-........................bench_equal_algorithm_constant   0.000057        0.000029        0.000040    0.000032        0.000030
-.bench_kind_algorithm_constant   0.000038        0.000038        0.000033        0.000035   0.000038
-.bench_instance_algorithm_constant       0.000038        0.000026        0.000039        0.000029    0.000026
-.............
-
-Finished in 0.094395s, 413.1566 runs/s, 1652.6264 assertions/s.
-39 runs, 156 assertions, 0 failures, 0 errors, 0 skips
-```
-
-> ruby ./runner/full.rb
-
-```ruby
-~~~~~~~~~~~~~~~~~~~~~~~~~~ mini_test in filename list ~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ minitest file load ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_date.rb
-C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_encode.rb
-C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_method.rb
-C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_search.rb
-C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_sort.rb
-C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_updown.rb
-C:/Users/username/GitLab/zinbeijett/mini_test/mini_test_version.rb
-C:/Users/username/GitLab/zinbeijett/mini_test/test_helper.rb
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ minitest file load ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~ mini_test in filename list ~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~ mini_test in filename list ~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ minitest file load ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_benchmark.rb
-C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_date.rb
-C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_encode.rb
-C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_matcher.rb
-C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_method.rb
-C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_sort.rb
-C:/Users/username/GitLab/zinbeijett/mini_unit/mini_unit_version.rb
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ minitest file load ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~ mini_test in filename list ~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-
-Run options: --seed 34876
-
-# Running:
-
-....................................bench_equal_algorithm_constant       0.000036        0.000029    0.000030        0.000028        0.000030
-.bench_kind_algorithm_constant   0.000054        0.000028        0.000025        0.000025   0.000028
-.bench_instance_algorithm_constant       0.000038        0.000027        0.000025        0.000027    0.000026
-.
-
-Finished in 0.081147s, 480.6099 runs/s, 1922.4394 assertions/s.
-39 runs, 156 assertions, 0 failures, 0 errors, 0 skips
-```
-
-> すべてPASSです。テストは通っています。
 
 ### romaji + katakana
 
 ```ruby
-git clone git@github.com:takkii/zinbeijett.git
-
-cd zinbeijett
-
 tenji_log A I U E O
 
 ruby ./runner/romaji.rb
@@ -730,6 +651,6 @@ curl -X POST -H "Content-Type: application/json" -d @data.json http://localhost:
 sheltered-girl -p ~/newworld/json/data.json http://localhost:1337/datas
 ```
 
-_※ sheltered-girl/curlコマンド、結果は同じです。ポストする対象は節度や法令を守ってください。_
+_※ sheltered-girl/curlコマンド、出力結果はほぼ同じです。ポストする対象は節度や法令を守ってください。_
 
 > sheltered-girlは無保証です。MITライセンスを守ってください。
