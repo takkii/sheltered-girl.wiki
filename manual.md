@@ -187,7 +187,7 @@ bundle exec rake
 #### 機能一覧
 
 ```ruby
-zinbeijett バージョン情報 ライセンス情報 ヘルプ情報 スタートページ
+sheltered-girl バージョン情報 ライセンス情報 ヘルプ情報 スタートページ JSONデータをポスト
 
 aqua 全文検索(=~) 全文検索(match) AND検索 NOT検索 OR検索 メールアドレス検索 GC表示 文字列カウント 作成者情報 
 
@@ -226,9 +226,9 @@ access_token_secret = "登録したアクセストークンシークレットキ
 # あるかも知れないメッセージ
 gem install pycall
 
-env PYTHON_CONFIGURE_OPTS='--enable-shared' pyenv install 3.13.7
+env PYTHON_CONFIGURE_OPTS='--enable-shared' pyenv install 3.13.13
 
-Python 3.13.7 already install N/ Still install Y/
+Python 3.13.13 already install N/ Still install Y/
 
 ※ わからないときはとりあえずYを選びます...
 ```
@@ -452,7 +452,7 @@ Latest license terms are as follows,
 
 The MIT License
 
-Copyright (c) 2024 - 2025 Takayuki Kamiyama
+Copyright (c) 2024 - 2026 Takayuki Kamiyama
 
     - 日本語訳 -
 
@@ -511,9 +511,9 @@ Copyright (c) 2024 - 2025 Takayuki Kamiyama
 ```ruby
 ---------------------------STATUS---------------------------
 
-BMI_VERSION : 1.0.3.2-2025.09.06
+BMI_VERSION : 1.0.3.2-2026.06.08
 
-Copyright (c) 2024 - 2025 Takayuki Kamiyama
+Copyright (c) 2024 - 2026 Takayuki Kamiyama
 
 ---------------------------STATUS---------------------------
 ```
