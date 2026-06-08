@@ -62,7 +62,7 @@ heats -v
 # nyasocom_ossプロジェクトをひな形として生成
 heats oss
 
-# nyasocom2プロジェクトをひな形として生成
+# nyasocom_twoプロジェクトをひな形として生成
 heats two
 
 # purplehazeプロジェクトをひな形として生成
@@ -78,7 +78,7 @@ heats app
 heats new 割り当てるプロジェクト名
 heats new example
 
-# nyasocom2をプロジェクト名を指定してひな形として生成
+# nyasocom_twoをプロジェクト名を指定してひな形として生成
 heats cook 割り当てるプロジェクト名
 heats cook example
 
