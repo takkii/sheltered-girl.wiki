@@ -1,12 +1,6 @@
-### sheltered-girlのwikiです。
+### sheltered-girl
 
-※ イラストは、にゃそこん弐です。
-
-> gem install grouse
-
-依存ライブラリを解消することで、rubygems/[sheltered-girl](https://rubygems.org/gems/sheltered-girl)はインストール完了です✅️
-
-_現在バージョン: V4.0.8.3_
+_現在バージョン: V4.1.3_
 
 #### 実装完了
 
@@ -49,6 +43,8 @@ _現在バージョン: V4.0.8.3_
 - [x] リファクタリング、sheltered-girlの-p/postコマンドを調整しました。(v4.0.8.1)
 - [x] リファクタリング、heatコマンドのpurplehaze対応とhyokaproject追加。(v4.0.8.2)
 - [x] リファクタリングを行いました。(v4.0.8.3)
+
+_※ MIT→Vimライセンス移行に伴い修正しました。_
 
 #### nyasocom_frameの説明
 
@@ -196,7 +192,7 @@ aqua 全文検索(=~) 全文検索(match) AND検索 NOT検索 OR検索 メール
     
 drubyレシーバ drubyライター(データ送り) バージョン情報 形態素解析 わかち書き わかち書き&ワードカウント
 
-つぶやきツール ログがとれるつぶやきツール 全文検索(match)の結果をログ書き出し ハッシュ値で暗号化   
+つぶやきツール ログがとれるつぶやきツール 全文検索(match)の結果をログ書き出し ハッシュ値で暗号化　マンデルブロ集合出力   
 
 twitterへ投稿 TwitterのTL取得 サイコロを6回転がす ローマ字から点字出力　ローマ字から点字出力(ログ記録)
 
@@ -651,5 +647,3 @@ sheltered-girl -p ~/newworld/json/data.json http://localhost:1337/datas
 ```
 
 _※ sheltered-girl/curlコマンド、結果はほぼ同じです。ポストする対象は節度や法令を守ってください。_
-
-> sheltered-girlは無保証です。MITライセンスを守ってください。
