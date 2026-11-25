@@ -1,1 +1,1 @@
-_expired my ruby life is._
+_expired my ruby life is.💸_
