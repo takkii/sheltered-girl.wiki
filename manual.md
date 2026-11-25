@@ -642,8 +642,8 @@ curl -X POST -H "Content-Type: application/json" -d "@C:/Users/user/newworld/jso
 ```
 
 ```markdown
-# sheltered-girl -p/post ポストするJSONデータ ポスト先URL
-sheltered-girl -p ~/newworld/json/data.json http://localhost:1337/datas
+# lady -p/post ポストするJSONデータ ポスト先URL
+lady -p ~/newworld/json/data.json http://localhost:1337/datas
 ```
 
-_※ sheltered-girl/curlコマンド、結果はほぼ同じです。ポストする対象は節度や法令を守ってください。_
+_※ lady/curlコマンド、コンプライアンスを意識してください。私は、ladyコマンドを愛用しています。_
