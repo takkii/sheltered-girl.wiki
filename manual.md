@@ -1,6 +1,8 @@
 ### sheltered-girl
 
-_現在バージョン: V4.1.3_
+_現在バージョン: 4.1.4.2_
+
+> 更新履歴: 2026/11/27 RubyGems/sheltered-girl
 
 #### 実装完了
 
